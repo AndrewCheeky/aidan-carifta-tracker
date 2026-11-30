@@ -116,10 +116,11 @@
   .t-item.next h3{color:var(--gold)}
   .t-item p{color:var(--muted);font-size:.95rem}
   .pill{display:inline-block;margin-top:.8rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;padding:.3rem .6rem;border-radius:99px;border:1px solid var(--line);color:var(--teal-soft);text-transform:uppercase}
+  .pill.silver{border-color:rgba(200,205,210,.5);color:#d5d9de}
   .pill.bronze{border-color:rgba(201,138,75,.5);color:#e2ad78}
 
   /* ACHIEVEMENTS */
-  .ach{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .ach{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
   .medal{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:2.2rem 2rem 2rem 2.4rem;overflow:hidden}
   .medal::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,#e2ad78,var(--bronze))}
   .medal .disc{position:absolute;right:1.6rem;top:1.6rem;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0c08e,var(--bronze) 55%,#8a5a2c);display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:1.5rem;color:#3a2410;box-shadow:inset 0 -3px 6px rgba(0,0,0,.25)}
@@ -309,7 +310,7 @@
 <div class="strip">
   <div class="wrap">
     <div class="stat"><b>3<em>×</em></b><span>Jamaica representative</span></div>
-    <div class="stat"><b>3</b><span>Goodwill medals · 1 gold, 2 bronze</span></div>
+    <div class="stat"><b>7</b><span>Goodwill medals · 2 gold, 1 silver, 4 bronze</span></div>
     <div class="stat"><b>1</b><span>National age-group record</span></div>
     <div class="stat"><b>'27</b><span>Target: CARIFTA, Trinidad</span></div>
   </div>
@@ -326,7 +327,7 @@
       <div class="bio">
         <p>Aidan Seaton is a Jamaican competitive swimmer from Kingston who has worn the national colours at the Goodwill Swimming Championships three times: in 2023, 2025 and 2026.</p>
         <p>A student at Campion College, Aidan trains and races with Tornadoes Swim Club, one of Jamaica's established age-group programmes. He competes in breaststroke, butterfly, freestyle and the individual medley, where versatility across strokes counts as much as raw speed.</p>
-        <p>His breakthrough came at the 2025 Goodwill Championships in Barbados (15–17 August), where he won gold in the 100m breaststroke and bronze in the 200m IM and 100m butterfly. That same year he swam on a Tornadoes relay that set a Jamaican national age-group record in the 11–12 mixed 400m medley relay.</p>
+        <p>His breakthrough came at the 2025 Goodwill Championships in Barbados (15–17 August), where he won gold in the 100m breaststroke and bronze in the 200m IM, 100m butterfly and the boys 11–12 free relay. That same year he swam on a Tornadoes relay that set a Jamaican national age-group record in the 11–12 mixed 400m medley relay.</p>
         <p>In August 2026 he made his third Goodwill team, swimming eight events in the Boys 13–14 age group at the 30th edition in Trinidad &amp; Tobago. Aidan's focus now is CARIFTA Aquatics 2027 in Trinidad &amp; Tobago, the Caribbean's main age-group championship and the next step on his international path.</p>
       </div>
       <div class="quote">"[Add a short quote from Aidan about what swimming for Jamaica means to him.]"<small>Aidan Seaton, in his own words</small></div>
@@ -360,14 +361,14 @@
       <div class="t-item rv">
         <div class="t-year">2023</div>
         <h3>Goodwill Championships</h3>
-        <p>First international selection for Jamaica, and first experience of racing regional rivals.</p>
-        <span class="pill">Debut</span>
+        <p>First international selection for Jamaica, on home waters in the 9–10 age group. Aidan came home with three relay medals: gold in the free relay, silver in the medley relay and bronze in the 400m free relay.</p>
+        <span class="pill">Debut</span> <span class="pill" style="border-color:rgba(245,197,66,.5);color:var(--gold)">1 Gold</span> <span class="pill silver">1 Silver</span> <span class="pill bronze">1 Bronze</span>
       </div>
       <div class="t-item rv">
         <div class="t-year">2025</div>
         <h3>Goodwill · Barbados</h3>
-        <p>Breakthrough meet in the 11–12 age group: gold in the 100m breaststroke, bronze in the 200m IM and 100m butterfly.</p>
-        <span class="pill" style="border-color:rgba(245,197,66,.5);color:var(--gold)">1 Gold</span> <span class="pill bronze">2 Bronze</span>
+        <p>Breakthrough meet in the 11–12 age group: gold in the 100m breaststroke, bronze in the 200m IM, 100m butterfly and as part of the boys 11–12 free relay.</p>
+        <span class="pill" style="border-color:rgba(245,197,66,.5);color:var(--gold)">1 Gold</span> <span class="pill bronze">3 Bronze</span>
       </div>
       <div class="t-item rv">
         <div class="t-year">2026</div>
@@ -416,6 +417,18 @@
         <h3>100m<br>Butterfly</h3>
         <div class="time">1:09.18<small style="display:inline;padding:0;margin-left:.4rem;font-size:.7rem">SCM</small></div>
         <p>Individual podium on the international stage</p>
+      </div>
+      <div class="medal rv">
+        <div class="disc">3</div>
+        <small>Bronze · 2025 Goodwill, Barbados</small>
+        <h3>Boys 11–12<br>Free Relay</h3>
+        <div class="time">1:54.77<small style="display:inline;padding:0;margin-left:.4rem;font-size:.7rem">SCM</small></div>
+        <p>Team medal for Jamaica</p>
+      </div>
+      <div class="medal rv" style="grid-column:1/-1">
+        <small>Relay medals · 2023 Goodwill, Jamaica</small>
+        <h3>Boys 9–10 Relays</h3>
+        <p><span class="pill" style="margin:0 .4rem .4rem 0;border-color:rgba(245,197,66,.5);color:var(--gold)">Gold · 200m Free Relay · 2:06.78</span><span class="pill silver" style="margin:0 .4rem .4rem 0">Silver · 400m Medley Relay · 5:41.16</span><span class="pill bronze" style="margin:0 .4rem .4rem 0">Bronze · 400m Free Relay · 5:00.68</span></p>
       </div>
       <div class="record rv">
         <div class="time">5:00.03</div>
