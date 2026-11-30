@@ -13,7 +13,7 @@ python scripts/build.py
 python -m unittest discover -s tests -v
 ```
 
-`app.js`, `index.html` and `style.css` at the root are authoritative; the build copies them to `docs/`. Competitor results are published separately as `docs/competitors.json` and fetched when Rivals opens. Publish `docs/` using the existing GitHub Pages workflow.
+`index.html` is Aidan's profile (the site's home page); the tracker lives at `tracker.html`; `profile.html` is a redirect kept for old links. `app.js`, `tracker.html` and `style.css` at the root are authoritative for the tracker; the build copies them to `docs/`. Competitor results are published separately as `docs/competitors.json` and fetched when Rivals opens. Publish `docs/` using the existing GitHub Pages workflow.
 
 ## Coach notes
 The published source is `data/coach_notes.json`. Edit notes in Meet Plan and **Export coach notes JSON**. Import to restore; commit the exported file as `data/coach_notes.json` to publish notes. There is no online save backend.

@@ -6,7 +6,7 @@ class TrendSources(unittest.TestCase):
   for x in ("DATA.swimcloud_supplemental", "['LCM','SCM']", "Supplemental results are not verified CARIFTA qualifying evidence", "source_pdf", "source_page"):
    self.assertIn(x,s)
  def test_new_navigation_and_evidence(self):
-  html=(Path(__file__).resolve().parents[1]/"docs/index.html").read_text()
+  html=(Path(__file__).resolve().parents[1]/"docs/tracker.html").read_text()
   for tab in ('today','events','rivals','swim','evidence'):
    self.assertIn(f'data-tab="{tab}"',html)
   self.assertNotIn('data-tab="meets"',html)

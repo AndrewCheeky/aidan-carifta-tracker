@@ -17,7 +17,7 @@ class DateConflicts(unittest.TestCase):
  def test_no_notes_or_public_legacy(self):
   for file in ['data/coach_notes.json','docs/coach_notes.json','docs/legacy.html']:
    self.assertFalse((ROOT/file).exists(),file)
-  for file in ['app.js','index.html','docs/app.js','docs/index.html']:
+  for file in ['app.js','tracker.html','docs/app.js','docs/tracker.html']:
    text=(ROOT/file).read_text()
    for phrase in ['coach_notes','renderMeets','wireNotes','Meet Plan','coach-sheet']:
     self.assertNotIn(phrase,text)
