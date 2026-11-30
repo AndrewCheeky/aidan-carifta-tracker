@@ -19,6 +19,6 @@ class FinalIntegration(unittest.TestCase):
   self.assertIn("a(standard(e)?.source_url,'Standard source')",js)
   self.assertNotIn('renderMeets()',js)
  def test_root_and_deployed_assets_match(self):
-  for name in ('app.js','index.html','style.css'):
+  for name in ('app.js','tracker.html','index.html','style.css'):
    self.assertEqual((ROOT/name).read_bytes(),(ROOT/'docs'/name).read_bytes())
 if __name__=='__main__':unittest.main()

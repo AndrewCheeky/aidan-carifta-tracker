@@ -362,7 +362,7 @@ output['date_conflicts']=date_conflicts
 (DOCS/'competitors.json').write_text(json.dumps(output.pop('asaj_competitor_results'),separators=(',',':'),ensure_ascii=False))
 (DOCS/'data.json').write_text(json.dumps(output,separators=(',',':'),ensure_ascii=False))
 # Root UI is authoritative; deploy copies are generated consistently.
-for filename in ('index.html','style.css','app.js','profile.html'):
+for filename in ('index.html','tracker.html','profile.html','style.css','app.js'):
     (DOCS/filename).write_bytes((ROOT/filename).read_bytes())
 # Profile page photos: GitHub Pages publishes only docs/, so copy them there.
 shutil.copytree(ROOT/'images'/'profile',DOCS/'images'/'profile',dirs_exist_ok=True)
