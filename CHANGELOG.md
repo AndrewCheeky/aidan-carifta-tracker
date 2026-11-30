@@ -2,6 +2,9 @@
 - Meets: 2026 ASAJ Walter Lowi Memorial Sprint Classic moved from 14-15 Nov to Sat 28 Nov 2026 (ASAJ homepage and event page); link now points at the meet's own ASAJ page. Fixes the "Next meet" panel, which was skipping a meet happening the next day.
 
 ## 2026-11-29
+- Profile: added club coach Wendy Lee (Tornadoes) and school coach Gillian Millwood (Campion College) to the Connect section.
+
+## 2026-11-29
 - Profile: added the 2025 Goodwill boys 11-12 free relay bronze (1:54.77 SCM, Meet Mobile, not ASAJ-verified); 2023 Goodwill (Jamaica, boys 9-10) relays from Meet Mobile: gold 200 free relay, silver 400 medley relay, bronze 400 free relay. Goodwill medals now 7 (2 gold, 1 silver, 4 bronze); not ASAJ-verified.
 
 ## 2026-11-29
