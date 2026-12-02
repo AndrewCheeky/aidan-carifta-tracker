@@ -1,4 +1,4 @@
-Published race rows: 54
+Published race rows: 58
 
 Held mentions/files:
 ('2026 ASAJ BB Distance Challenge results.pdf', 8, 'Excluded DQ', '---  Seaton, Aidan          13 TOR           DQ')
