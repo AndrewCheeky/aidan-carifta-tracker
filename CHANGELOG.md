@@ -1,6 +1,10 @@
 ## 2026-11-27 · Walter Lowi meet date corrected
 - Meets: 2026 ASAJ Walter Lowi Memorial Sprint Classic moved from 14-15 Nov to Sat 28 Nov 2026 (ASAJ homepage and event page); link now points at the meet's own ASAJ page. Fixes the "Next meet" panel, which was skipping a meet happening the next day.
 
+## 2026-12-02
+- Added the official 2026 Walter Lowi Memorial Sprint Classic results (28 Nov 2026, ASAJ results PDF): Aidan's 50 Fly 28.01 (2nd), 100 Fly 1:04.23 (2nd), 100 Breast 1:16.86 (4th) and 50 Free 27.32 (4th), plus the Boys 13-14 and other gendered rival results from the same PDF. The PDF layout is two-column, so rows were read by page and checked against the finisher counts; the extract scripts now keep rows from PDFs that are in docs/asaj-pdfs but not in sources/.
+- Profile: 100 Fly best 1:04.23 (progression -8.19s) and 2026 50 Free 27.32 (-32.37s since 2017).
+
 ## 2026-11-29
 - Profile: added club coach Wendy Lee (Tornadoes) and school coach Gillian Millwood (Campion College) to the Connect section.
 

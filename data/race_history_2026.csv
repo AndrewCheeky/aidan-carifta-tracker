@@ -53,3 +53,7 @@ event,swimmer,age,club,time,course,meet_name,race_date,round,source_url,source_d
 200 Fly,Aidan Seaton,13,TOR,2:34.11,LCM,2026 Dean Martin Memorial Swim Meet,2026-10-30,Finals,https://www.asaj.com.jm/,2026-11-01,true,asaj-pdfs/2026 Dean Martin results.pdf,9,2026-10-30 to 2026-11-01,meet_range
 200 IM,Aidan Seaton,13,TOR,2:31.06,LCM,2026 Dean Martin Memorial Swim Meet,2026-10-30,Finals,https://www.asaj.com.jm/,2026-11-01,true,asaj-pdfs/2026 Dean Martin results.pdf,2,2026-10-30 to 2026-11-01,meet_range
 400 IM,Aidan Seaton,13,TOR,5:29.46,LCM,2026 Dean Martin Memorial Swim Meet,2026-10-30,Finals,https://www.asaj.com.jm/,2026-11-01,true,asaj-pdfs/2026 Dean Martin results.pdf,11,2026-10-30 to 2026-11-01,meet_range
+100 Breast,Aidan Seaton,13,TOR,1:16.86,LCM,2026 Walter Lowi Memorial Sprint Classic,2026-11-28,Finals,https://www.asaj.com.jm/,2026-11-28,true,asaj-pdfs/2026 Walter Lowi results.pdf,9,2026-11-28,exact
+100 Fly,Aidan Seaton,13,TOR,1:04.23,LCM,2026 Walter Lowi Memorial Sprint Classic,2026-11-28,Finals,https://www.asaj.com.jm/,2026-11-28,true,asaj-pdfs/2026 Walter Lowi results.pdf,6,2026-11-28,exact
+50 Fly,Aidan Seaton,13,TOR,28.01,LCM,2026 Walter Lowi Memorial Sprint Classic,2026-11-28,Finals,https://www.asaj.com.jm/,2026-11-28,true,asaj-pdfs/2026 Walter Lowi results.pdf,1,2026-11-28,exact
+50 Free,Aidan Seaton,13,TOR,27.32,LCM,2026 Walter Lowi Memorial Sprint Classic,2026-11-28,Finals,https://www.asaj.com.jm/,2026-11-28,true,asaj-pdfs/2026 Walter Lowi results.pdf,11,2026-11-28,exact

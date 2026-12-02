@@ -44,7 +44,7 @@ class RivalsViewTests(unittest.TestCase):
         self.assertEqual([(r['short_name'],r['count']) for r in v['watch']],[('Aidan S.',2),('Joel S.',2)])
     def test_live_data_privacy_and_unchanged_rank(self):
         data=json.loads((ROOT/'docs/data.json').read_text());v=data['rivals_view']
-        self.assertEqual(v['summary'],{'top_two_count':5,'events_with_eligible_results':8,'closest_chase':{'event':'100 Fly','gap_seconds':.06},'needs_swim_count':5})
+        self.assertEqual(v['summary'],{'top_two_count':5,'events_with_eligible_results':11,'closest_chase':{'event':'100 Fly','gap_seconds':1.22},'needs_swim_count':2})
         self.assertEqual(v['excluded_meets'],[])
         for group in v['groups'].values():
             for c in group:
