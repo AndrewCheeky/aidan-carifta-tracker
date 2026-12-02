@@ -57,3 +57,19 @@ class ProfileStoryPlaceholderTests(unittest.TestCase):
             visible = re.sub(r'<!--.*?-->', '', text, flags=re.S)
             self.assertNotIn('[FILL IN', visible, f'{name}: unfilled placeholder is visible on the page')
             self.assertIn('<section id="story">', visible, name)
+
+
+class WalterLowiResultsTests(unittest.TestCase):
+    def test_lowi_official_swims_and_pdf_published(self):
+        import csv
+        rows = [r for r in csv.DictReader((ROOT / 'data/race_history_2026.csv').open(newline='')) if 'Walter Lowi' in r['meet_name']]
+        got = {(r['event'], r['time'], r['source_page']) for r in rows}
+        self.assertEqual(got, {('50 Fly', '28.01', '1'), ('100 Fly', '1:04.23', '6'), ('100 Breast', '1:16.86', '9'), ('50 Free', '27.32', '11')})
+        for r in rows:
+            self.assertTrue((ROOT / 'docs' / r['source_pdf']).is_file())
+        self.assertTrue(any('Walter Lowi' in r['source_pdf'] for r in csv.DictReader((ROOT / 'data/asaj_competitor_results.csv').open(newline=''))))
+
+    def test_profile_shows_lowi_times(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        for t in ('1:04.23', '27.32', '&minus;8.19s', '&minus;32.37s'):
+            self.assertIn(t, html)

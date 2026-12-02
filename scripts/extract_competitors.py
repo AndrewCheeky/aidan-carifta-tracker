@@ -49,6 +49,11 @@ def main():
   try:
    rows,n=parse(path);allrows.extend(rows);held.append(f'{path.name}: {len(rows)} rows, {n} mixed/unattributed held')
   except Exception as exc:held.append(f'{path.name}: held, {exc}')
+ # Rows from PDFs that are published in docs/asaj-pdfs but not kept in sources/ (for example single-column
+ # layouts checked by hand) are preserved so a rebuild never drops them.
+ if OUT.exists():
+  with OUT.open(newline='') as f:
+   allrows.extend(r for r in csv.DictReader(f) if not (SRC/Path(r['source_pdf']).name).exists())
  # One physical race appears once, even if PDF extraction repeats it.
  unique={(r['source_pdf'],r['source_page'],r['event'],r['swimmer'],r['round'],r['time']):r for r in allrows}
  with OUT.open('w',newline='') as f:

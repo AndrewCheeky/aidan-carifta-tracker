@@ -70,6 +70,10 @@ def main():
    print(path.name,':',len(rows),'verified race rows')
   except Exception as exc:
    rejected.append((path.name,str(exc)));print('HELD',path.name,exc)
+ # Keep rows from PDFs published in docs/asaj-pdfs but not stored in sources/ (hand-checked layouts).
+ if OUT.exists():
+  with OUT.open(newline='') as f:
+   allrows+=[r for r in csv.DictReader(f) if not (SRC/Path(r['source_pdf']).name).exists()]
  # Deduplicate by exact source/round/event/time; preserve preliminary and final swims.
  unique={ (r['source_pdf'],r['event'],r['round'],r['time']):r for r in allrows }
  rows=sorted(unique.values(),key=lambda r:(r['race_date'],r['meet_name'],r['event'],r['round'],r['time']))
