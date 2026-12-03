@@ -323,13 +323,16 @@ output['calculated_intelligence']=intelligence
 # Qualifying-period rankings use only fully evidenced dated results. A meet
 # range crossing the cutoff, an undated result, or a conflicting PDF is excluded.
 # Every competitor's best eligible LCM result is counted once per event.
+# ASAJ and CARIFTA add one year to every swimmer on 1 January. Results printed in
+# 2026 at age 14 compete 15-17 at CARIFTA 2027; those printed at 12 move into 13-14.
+CARIFTA_2027_AGES=('12','13')
 qualifying_intelligence={}
 qualifying_ladders={}
 excluded_count=0
 for event in EVENTS:
     by_swimmer=defaultdict(list)
     for row in competitor_results:
-        if row['event']!=event or row['gender']!='Boys' or row['age'] not in ('13','14') or row['course']!='LCM':continue
+        if row['event']!=event or row['gender']!='Boys' or row['age'] not in CARIFTA_2027_AGES or row['course']!='LCM':continue
         if row.get('canonical_meet_start') and row['canonical_meet_start']<CARIFTA_START.isoformat():
             excluded_count+=1;continue
         if row['source_pdf'] in conflicting_pdfs and not conflict_eligibility[row['source_pdf']]:
