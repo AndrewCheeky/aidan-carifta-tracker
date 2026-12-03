@@ -1,3 +1,6 @@
+## 2026-12-03 · Rivals use the CARIFTA 2027 age groups
+- Rivals: ASAJ and CARIFTA add one year to every swimmer on 1 January, so the rival field now counts swimmers listed as 12 or 13 in 2026 results (they are 13–14 in 2027). Swimmers listed as 14 move up to 15–17 and no longer count. Top-two events go from 5 to 7; the closest chase is the 100 Back (1.66s). September ranking-sheet 2nd/3rd times still include 14-year-olds and remain provisional.
+
 ## 2026-11-27 · Walter Lowi meet date corrected
 - Meets: 2026 ASAJ Walter Lowi Memorial Sprint Classic moved from 14-15 Nov to Sat 28 Nov 2026 (ASAJ homepage and event page); link now points at the meet's own ASAJ page. Fixes the "Next meet" panel, which was skipping a meet happening the next day.
 
