@@ -1,3 +1,8 @@
+## 2026-12-16 · Christmas Open seeds
+- Rivals: added a Christmas Open panel (17–20 Dec 2026, National Aquatic Centre) from the posted ASAJ psych sheet. It shows Aidan's six entries, his seed rank among listed 13–14s and in the 2027 group, and who is seeded faster. Seeds are undated, so they are provisional and do not count toward qualifying rankings.
+- Not entered: 50 Fly, 100 Back, 100 Free and 200 Breast.
+- Kione Deshong (13, Black Sands) is seeded in the top two of several events but has no results in the imported ASAJ data, so he is not in the Rivals ladders yet.
+
 ## 2026-12-03 · Rivals use the CARIFTA 2027 age groups
 - Rivals: ASAJ and CARIFTA add one year to every swimmer on 1 January, so the rival field now counts swimmers listed as 12 or 13 in 2026 results (they are 13–14 in 2027). Swimmers listed as 14 move up to 15–17 and no longer count. Top-two events go from 5 to 7; the closest chase is the 100 Back (1.66s). September ranking-sheet 2nd/3rd times still include 14-year-olds and remain provisional.
 
