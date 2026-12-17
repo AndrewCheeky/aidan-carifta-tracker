@@ -1,0 +1,266 @@
+event,event_no,day,swimmer,age,club,seed_time
+200 Breast,6,Thu,"Deshong, Kione",13,Black Sands,2:39.53
+200 Breast,6,Thu,"Sinclair, Joel",13,Sharks,2:41.25
+200 Breast,6,Thu,"Gordon, Daniel",14,Ripples,2:42.77
+200 Breast,6,Thu,"French, Ariko",14,SASC,2:51.50
+200 Breast,6,Thu,"Ramdial, Luke",14,Ripples,2:52.42
+200 Breast,6,Thu,"Hall, Christian",13,TOR,2:58.74
+200 Breast,6,Thu,"Dennis, Aiden",12,Speedos,2:58.97
+200 Breast,6,Thu,"Vassell, Eze N",13,SMS-ZZ,2:59.35
+200 Breast,6,Thu,"Kalinowski, Calvin A",12,SMS-ZZ,3:02.43
+200 Breast,6,Thu,"Kim, Noah",12,Sharks,3:03.07
+200 Breast,6,Thu,"Jonas, Miguel",12,TOR,3:03.28
+200 Breast,6,Thu,"Spence, Noah",12,TOR,3:03.31
+200 Breast,6,Thu,"Henry, Hayden",14,TOR,3:04.36
+200 Breast,6,Thu,"Heaven, Matthew",14,Sharks,3:04.52
+200 Breast,6,Thu,"Rowe, Jayden",14,Vikings,3:08.54
+200 Breast,6,Thu,"Hoo Fung, Steven",12,SASC,3:15.19
+200 Breast,6,Thu,"Hines, Ethan",13,Vikings,3:18.01
+200 Breast,6,Thu,"Thompson, Zade",14,TOR,3:21.17
+200 Breast,6,Thu,"Atkins, Matai",13,SEAS,3:31.43
+200 Breast,6,Thu,"Mckenzie, Dre",12,Speedos,3:32.96
+200 Breast,6,Thu,"Maxwell, Joshua",13,Speedos,3:34.77
+200 Breast,6,Thu,"Sterling, Nyah",13,Speedos,3:36.02
+200 Breast,6,Thu,"Assam, Zavier",12,TOR,3:42.78
+200 Breast,6,Thu,"Baker, Matthew",14,SASC,3:42.81
+200 Breast,6,Thu,"Franklin, Roshawn",14,Ripples,3:48.33
+200 Breast,6,Thu,"Francis, Khalil",14,SASC,3:52.31
+200 Breast,6,Thu,"Chin, Zachary",13,SASC,3:53.20
+200 Breast,6,Thu,"Ismail, Nathaniel",12,SASC,4:15.51
+200 Breast,6,Thu,"Walker, Matthew",12,Vikings,4:38.45
+200 Breast,6,Thu,"Lewis, Justin P",14,SASC,6:25.95
+200 Breast,6,Thu,"Smith, Giovanni",14,Ripples,NT
+100 Fly,20,Thu,"Rochlani, Arush",14,TOR,1:01.99
+100 Fly,20,Thu,"Sinclair, Joel",13,Sharks,1:02.08
+100 Fly,20,Thu,"Seaton, Aidan",13,TOR,1:04.23
+100 Fly,20,Thu,"Deshong, Kione",13,Black Sands,1:04.47
+100 Fly,20,Thu,"Gordon, Daniel",14,Ripples,1:04.58
+100 Fly,20,Thu,"Parker, Noah G",13,HCA-ST,1:05.00
+100 Fly,20,Thu,"Whilby, Dominic Z",13,Makoz,1:05.94
+100 Fly,20,Thu,"Chin, Ethan",14,Speedos,1:08.21
+100 Fly,20,Thu,"Maxwell, Joshua",13,Speedos,1:09.89
+100 Fly,20,Thu,"Thompson, Zade",14,TOR,1:12.46
+100 Fly,20,Thu,"Chandler-Henry, Kaidyn",13,Alpha Sharks,1:12.53
+100 Fly,20,Thu,"Ramdial, Luke",14,Ripples,1:13.15
+100 Fly,20,Thu,"Williams, Logan",14,Speedos,1:14.81
+100 Fly,20,Thu,"Kennedy, John-Mark",14,Speedos,1:16.65
+100 Fly,20,Thu,"Vassell, Eze N",13,SMS-ZZ,1:20.00
+100 Fly,20,Thu,"Atkins, Matai",13,SEAS,1:21.61
+100 Fly,20,Thu,"Franklin, Roshawn",14,Ripples,1:22.14
+100 Fly,20,Thu,"Allen, David",14,SASC,1:24.28
+100 Fly,20,Thu,"Scott, Kirk A",14,Makoz,1:28.17
+100 Fly,20,Thu,"Grant, Zachary",13,Speedos,1:29.71
+100 Fly,20,Thu,"Baker, Matthew",14,SASC,1:38.84
+100 Fly,20,Thu,"Sterling, Nyah",13,Speedos,1:40.34
+50 Fly,44,Fri,"Gordon, Daniel",14,Ripples,27.81
+50 Fly,44,Fri,"Deshong, Kione",13,Black Sands,28.13
+50 Fly,44,Fri,"Whilby, Dominic Z",13,Makoz,29.02
+50 Fly,44,Fri,"Thompson, Zade",14,TOR,29.56
+50 Fly,44,Fri,"Heaven, Matthew",14,Sharks,29.65
+50 Fly,44,Fri,"Maxwell, Joshua",13,Speedos,30.39
+50 Fly,44,Fri,"Ramdial, Luke",14,Ripples,30.65
+50 Fly,44,Fri,"Chandler-Henry, Kaidyn",13,Alpha Sharks,31.05
+50 Fly,44,Fri,"Allen, David",14,SASC,31.19
+50 Fly,44,Fri,"Williams, Logan",14,Speedos,31.31
+50 Fly,44,Fri,"Atkins, Matai",13,SEAS,31.62
+50 Fly,44,Fri,"French, Ariko",14,SASC,31.76
+50 Fly,44,Fri,"Franklin, Roshawn",14,Ripples,31.96
+50 Fly,44,Fri,"Henry, Hayden",14,TOR,32.11
+50 Fly,44,Fri,"Baker, Matthew",14,SASC,33.36
+50 Fly,44,Fri,"Hines, Ethan",13,Vikings,33.38
+50 Fly,44,Fri,"Rowe, Jayden",14,Vikings,34.11
+50 Fly,44,Fri,"Hall, Christian",13,TOR,34.28
+50 Fly,44,Fri,"Scott, Kirk A",14,Makoz,34.47
+50 Fly,44,Fri,"Vassell, Eze N",13,SMS-ZZ,35.55
+50 Fly,44,Fri,"Atkinson, Vijar",13,Speedos,36.64
+50 Fly,44,Fri,"Sterling, Nyah",13,Speedos,37.94
+50 Fly,44,Fri,"Edwards, Karson",14,Speedos,38.04
+50 Fly,44,Fri,"Chin, Zachary",13,SASC,38.35
+50 Fly,44,Fri,"Grant, Zachary",13,Speedos,38.36
+50 Fly,44,Fri,"Peters, Ravi",13,Speedos,43.42
+50 Fly,44,Fri,"Francis, Khalil",14,SASC,45.02
+50 Fly,44,Fri,"Smith, Giovanni",14,Ripples,46.70
+100 Back,52,Fri,"Sobers, Mihael",14,Alpha Sharks,1:01.62
+100 Back,52,Fri,"Deshong, Kione",13,Black Sands,1:08.73
+100 Back,52,Fri,"Whilby, Dominic Z",13,Makoz,1:09.83
+100 Back,52,Fri,"Parker, Noah G",13,HCA-ST,1:10.34
+100 Back,52,Fri,"Kennedy, John-Mark",14,Speedos,1:15.38
+100 Back,52,Fri,"Maxwell, Joshua",13,Speedos,1:18.58
+100 Back,52,Fri,"Ismail, Jaiden",13,TOR,1:18.63
+100 Back,52,Fri,"Allen, David",14,SASC,1:19.38
+100 Back,52,Fri,"Williams, Logan",14,Speedos,1:22.05
+100 Back,52,Fri,"Gordon, Daniel",14,Ripples,1:24.04
+100 Back,52,Fri,"Thomas, Amare",13,TOR,1:26.33
+100 Back,52,Fri,"Scott, Kirk A",14,Makoz,1:30.95
+100 Back,52,Fri,"Sterling, Nyah",13,Speedos,1:33.37
+100 Back,52,Fri,"Grant, Zachary",13,Speedos,1:33.79
+100 Back,52,Fri,"Edwards, Karson",14,Speedos,1:40.42
+100 Back,52,Fri,"Francis, Khalil",14,SASC,1:54.28
+400 IM,58,Fri,"Sinclair, Joel",13,Sharks,5:06.85
+400 IM,58,Fri,"Rochlani, Arush",14,TOR,5:20.74
+400 IM,58,Fri,"Wan, William",12,Sharks,5:27.85
+400 IM,58,Fri,"Seaton, Aidan",13,TOR,5:28.27
+400 IM,58,Fri,"Whilby, Dominic Z",13,Makoz,5:30.08
+400 IM,58,Fri,"Kim, Noah",12,Sharks,5:36.63
+400 IM,58,Fri,"Heaven, Matthew",14,Sharks,5:44.96
+400 IM,58,Fri,"Chandler-Henry, Kaidyn",13,Alpha Sharks,5:50.29
+400 IM,58,Fri,"Gordon, Daniel",14,Ripples,5:56.88
+400 IM,58,Fri,"Chin, Ethan",14,Speedos,6:05.96
+400 IM,58,Fri,"Maxwell, Joshua",13,Speedos,6:08.74
+400 IM,58,Fri,"Kennedy, John-Mark",14,Speedos,6:10.27
+400 IM,58,Fri,"Vassell, Eze N",13,SMS-ZZ,6:20.69
+400 IM,58,Fri,"Ramdial, Luke",14,Ripples,6:22.36
+400 IM,58,Fri,"Whitelock, Dylan",12,Speedos,7:25.60
+400 IM,58,Fri,"McIntosh, Cruz",12,Ripples,7:33.18
+400 IM,58,Fri,"Franklin, Roshawn",14,Ripples,NT
+200 IM,76,Sat,"Sinclair, Joel",13,Sharks,2:24.10
+200 IM,76,Sat,"Deshong, Kione",13,Black Sands,2:26.33
+200 IM,76,Sat,"Seaton, Aidan",13,TOR,2:31.06
+200 IM,76,Sat,"Parker, Noah G",13,HCA-ST,2:32.48
+200 IM,76,Sat,"Gordon, Daniel",14,Ripples,2:32.90
+200 IM,76,Sat,"Wan, William",12,Sharks,2:34.32
+200 IM,76,Sat,"Whilby, Dominic Z",13,Makoz,2:34.63
+200 IM,76,Sat,"Jonas, Miguel",12,TOR,2:38.79
+200 IM,76,Sat,"Chandler-Henry, Kaidyn",13,Alpha Sharks,2:40.39
+200 IM,76,Sat,"Chin, Ethan",14,Speedos,2:43.32
+200 IM,76,Sat,"Kennedy, John-Mark",14,Speedos,2:45.17
+200 IM,76,Sat,"Maxwell, Joshua",13,Speedos,2:49.87
+200 IM,76,Sat,"Williams, Caleb",12,TOR,2:55.34
+200 IM,76,Sat,"Scott, Kirk A",14,Makoz,2:58.75
+200 IM,76,Sat,"Thompson, Zade",14,TOR,3:01.48
+200 IM,76,Sat,"Williams, Logan",14,Speedos,3:02.02
+200 IM,76,Sat,"Thomas, Amare",13,TOR,3:03.30
+200 IM,76,Sat,"Coke, Jahi",12,Speedos,3:06.51
+200 IM,76,Sat,"Atkins, Matai",13,SEAS,3:06.65
+200 IM,76,Sat,"Whitelock, Dylan",12,Speedos,3:11.50
+200 IM,76,Sat,"McIntosh, Cruz",12,Ripples,3:18.53
+200 IM,76,Sat,"Atkinson, Vijar",13,Speedos,3:21.03
+200 IM,76,Sat,"Grant, Zachary",13,Speedos,3:22.11
+200 IM,76,Sat,"Sterling, Nyah",13,Speedos,3:25.63
+200 IM,76,Sat,"Mckenzie, Dre",12,Speedos,3:34.81
+200 IM,76,Sat,"Hall, Zachary",12,Ripples,3:43.34
+200 IM,76,Sat,"Robinson, Chase",12,Speedos,3:52.18
+200 IM,76,Sat,"Armstrong, Khaleel",12,Speedos,3:53.96
+200 IM,76,Sat,"Ismail, Nathaniel",12,SASC,3:55.74
+200 IM,76,Sat,"Grey, Mykhail",12,Makoz,NT
+200 IM,76,Sat,"Francis, Khalil",14,SASC,NT
+200 IM,76,Sat,"Jefferson, Justin",12,Speedos,NT
+200 IM,76,Sat,"Reynolds, Joshua",12,Speedos,NT
+200 IM,76,Sat,"Henry, Hayden",14,TOR,NT
+200 IM,76,Sat,"Davidson, Kamar",12,TOR,NT
+200 IM,76,Sat,"Brown, Ajani",12,TOR,NT
+100 Free,90,Sat,"Sobers, Mihael",14,Alpha Sharks,54.99
+100 Free,90,Sat,"Deshong, Kione",13,Black Sands,56.56
+100 Free,90,Sat,"Parker, Noah G",13,HCA-ST,56.70
+100 Free,90,Sat,"Gordon, Daniel",14,Ripples,57.73
+100 Free,90,Sat,"Heaven, Matthew",14,Sharks,57.97
+100 Free,90,Sat,"Ventura, Dimitri",13,Vikings,58.83
+100 Free,90,Sat,"Higgo, Colt K",14,SMS-ZZ,59.92
+100 Free,90,Sat,"Chin, Ethan",14,Speedos,1:00.93
+100 Free,90,Sat,"Henry, Hayden",14,TOR,1:01.80
+100 Free,90,Sat,"Allen, David",14,SASC,1:02.03
+100 Free,90,Sat,"French, Ariko",14,SASC,1:02.24
+100 Free,90,Sat,"Ramdial, Luke",14,Ripples,1:02.39
+100 Free,90,Sat,"Hall, Christian",13,TOR,1:03.21
+100 Free,90,Sat,"Maxwell, Joshua",13,Speedos,1:03.38
+100 Free,90,Sat,"Thompson, Zade",14,TOR,1:03.55
+100 Free,90,Sat,"Kennedy, John-Mark",14,Speedos,1:03.75
+100 Free,90,Sat,"Rowe, Jayden",14,Vikings,1:04.44
+100 Free,90,Sat,"Scott, Kirk A",14,Makoz,1:04.69
+100 Free,90,Sat,"Thomas, Amare",13,TOR,1:05.30
+100 Free,90,Sat,"Hines, Ethan",13,Vikings,1:06.76
+100 Free,90,Sat,"Franklin, Roshawn",14,Ripples,1:06.96
+100 Free,90,Sat,"Williams, Logan",14,Speedos,1:08.40
+100 Free,90,Sat,"Ismail, Jaiden",13,TOR,1:09.04
+100 Free,90,Sat,"Atkinson, Vijar",13,Speedos,1:10.31
+100 Free,90,Sat,"Baker, Matthew",14,SASC,1:10.83
+100 Free,90,Sat,"Atkins, Matai",13,SEAS,1:11.65
+100 Free,90,Sat,"Chin, Zachary",13,SASC,1:11.93
+100 Free,90,Sat,"Grant, Zachary",13,Speedos,1:12.08
+100 Free,90,Sat,"Peters, Ravi",13,Speedos,1:12.80
+100 Free,90,Sat,"Edwards, Karson",14,Speedos,1:13.20
+100 Free,90,Sat,"Francis, Khalil",14,SASC,1:13.27
+100 Free,90,Sat,"Sterling, Nyah",13,Speedos,1:13.79
+100 Free,90,Sat,"Ricketts, Joshua",14,Vikings,1:18.71
+100 Free,90,Sat,"Lewis, Justin P",14,SASC,1:41.52
+100 Free,90,Sat,"Walker, Alexander",14,Vikings,1:48.06
+100 Free,90,Sat,"Smith, Giovanni",14,Ripples,NT
+200 Fly,96,Sat,"Rochlani, Arush",14,TOR,2:18.46
+200 Fly,96,Sat,"Sinclair, Joel",13,Sharks,2:21.97
+200 Fly,96,Sat,"Wan, William",12,Sharks,2:30.47
+200 Fly,96,Sat,"Ledgister, Keniel",12,UNAAS,2:31.62
+200 Fly,96,Sat,"Seaton, Aidan",13,TOR,2:34.11
+200 Fly,96,Sat,"Whilby, Dominic Z",13,Makoz,2:42.65
+200 Fly,96,Sat,"Chandler-Henry, Kaidyn",13,Alpha Sharks,2:43.91
+200 Fly,96,Sat,"Kim, Noah",12,Sharks,2:43.96
+200 Fly,96,Sat,"Chin, Ethan",14,Speedos,2:54.56
+200 Fly,96,Sat,"Williams, Logan",14,Speedos,2:57.99
+200 Fly,96,Sat,"Vassell, Eze N",13,SMS-ZZ,2:58.97
+200 Fly,96,Sat,"Maxwell, Joshua",13,Speedos,3:05.99
+200 Fly,96,Sat,"Kennedy, John-Mark",14,Speedos,3:23.55
+200 Fly,96,Sat,"Grant, Zachary",13,Speedos,3:36.74
+200 Fly,96,Sat,"Whitelock, Dylan",12,Speedos,NT
+50 Free,116,Sun,"Deshong, Kione",13,Black Sands,25.58
+50 Free,116,Sun,"Gordon, Daniel",14,Ripples,25.84
+50 Free,116,Sun,"Rochlani, Arush",14,TOR,25.92
+50 Free,116,Sun,"Sinclair, Joel",13,Sharks,26.24
+50 Free,116,Sun,"Whilby, Dominic Z",13,Makoz,27.26
+50 Free,116,Sun,"Heaven, Matthew",14,Sharks,27.30
+50 Free,116,Sun,"Seaton, Aidan",13,TOR,27.32
+50 Free,116,Sun,"Ventura, Dimitri",13,Vikings,27.40
+50 Free,116,Sun,"Parker, Noah G",13,HCA-ST,27.49
+50 Free,116,Sun,"Chin, Ethan",14,Speedos,27.72
+50 Free,116,Sun,"Thompson, Zade",14,TOR,27.89
+50 Free,116,Sun,"Maxwell, Joshua",13,Speedos,27.99
+50 Free,116,Sun,"Allen, David",14,SASC,28.19
+50 Free,116,Sun,"Henry, Hayden",14,TOR,28.32
+50 Free,116,Sun,"Franklin, Roshawn",14,Ripples,28.45
+50 Free,116,Sun,"Kennedy, John-Mark",14,Speedos,28.49
+50 Free,116,Sun,"Scott, Kirk A",14,Makoz,28.72
+50 Free,116,Sun,"Atkinson, Vijar",13,Speedos,28.90
+50 Free,116,Sun,"Ramdial, Luke",14,Ripples,28.95
+50 Free,116,Sun,"Rowe, Jayden",14,Vikings,29.06
+50 Free,116,Sun,"French, Ariko",14,SASC,29.27
+50 Free,116,Sun,"Chandler-Henry, Kaidyn",13,Alpha Sharks,29.29
+50 Free,116,Sun,"Ismail, Jaiden",13,TOR,29.41
+50 Free,116,Sun,"Atkins, Matai",13,SEAS,29.58
+50 Free,116,Sun,"Hines, Ethan",13,Vikings,29.79
+50 Free,116,Sun,"Thomas, Amare",13,TOR,29.80
+50 Free,116,Sun,"Williams, Logan",14,Speedos,30.44
+50 Free,116,Sun,"Peters, Ravi",13,Speedos,30.64
+50 Free,116,Sun,"Edwards, Karson",14,Speedos,30.78
+50 Free,116,Sun,"Baker, Matthew",14,SASC,30.92
+50 Free,116,Sun,"Chin, Zachary",13,SASC,31.25
+50 Free,116,Sun,"Sterling, Nyah",13,Speedos,31.67
+50 Free,116,Sun,"Francis, Khalil",14,SASC,32.44
+50 Free,116,Sun,"Ricketts, Joshua",14,Vikings,32.64
+50 Free,116,Sun,"Smith, Giovanni",14,Ripples,37.19
+50 Free,116,Sun,"Walker, Alexander",14,Vikings,41.88
+50 Free,116,Sun,"Lewis, Justin P",14,SASC,42.93
+50 Free,116,Sun,"McFarlane, Tyler",13,Wahoo,NT
+100 Breast,126,Sun,"Gordon, Daniel",14,Ripples,1:11.47
+100 Breast,126,Sun,"French, Ariko",14,SASC,1:11.69
+100 Breast,126,Sun,"Deshong, Kione",13,Black Sands,1:11.70
+100 Breast,126,Sun,"Sinclair, Joel",13,Sharks,1:11.81
+100 Breast,126,Sun,"Ramdial, Luke",14,Ripples,1:14.10
+100 Breast,126,Sun,"Seaton, Aidan",13,TOR,1:16.86
+100 Breast,126,Sun,"Vassell, Eze N",13,SMS-ZZ,1:20.49
+100 Breast,126,Sun,"Hall, Christian",13,TOR,1:21.75
+100 Breast,126,Sun,"Rowe, Jayden",14,Vikings,1:23.31
+100 Breast,126,Sun,"Henry, Hayden",14,TOR,1:23.78
+100 Breast,126,Sun,"Hines, Ethan",13,Vikings,1:26.88
+100 Breast,126,Sun,"Thompson, Zade",14,TOR,1:27.45
+100 Breast,126,Sun,"Kennedy, John-Mark",14,Speedos,1:28.54
+100 Breast,126,Sun,"Scott, Kirk A",14,Makoz,1:29.87
+100 Breast,126,Sun,"Baker, Matthew",14,SASC,1:33.26
+100 Breast,126,Sun,"Atkins, Matai",13,SEAS,1:34.30
+100 Breast,126,Sun,"Chin, Zachary",13,SASC,1:34.54
+100 Breast,126,Sun,"Sterling, Nyah",13,Speedos,1:37.89
+100 Breast,126,Sun,"Atkinson, Vijar",13,Speedos,1:38.39
+100 Breast,126,Sun,"Francis, Khalil",14,SASC,1:40.23
+100 Breast,126,Sun,"Edwards, Karson",14,Speedos,1:43.63
+100 Breast,126,Sun,"Williams, Logan",14,Speedos,1:44.68
+100 Breast,126,Sun,"Franklin, Roshawn",14,Ripples,1:47.87
+100 Breast,126,Sun,"Peters, Ravi",13,Speedos,1:51.52
+100 Breast,126,Sun,"Smith, Giovanni",14,Ripples,2:00.86
+100 Breast,126,Sun,"Ricketts, Joshua",14,Vikings,NT

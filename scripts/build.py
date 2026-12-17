@@ -9,6 +9,7 @@ EVENTS=json.loads((DATA/'athlete.json').read_text())['events']
 OFFICIAL_HOSTS={'asaj.com.jm','www.asaj.com.jm','liveresults.asaj.com.jm'}
 from urllib.parse import urlparse
 from rivals_view import make_view
+from christmas_open import build as build_christmas_open
 
 def seconds(s):
     s=s.strip()
@@ -358,6 +359,7 @@ for event in EVENTS:
         'lead_over_second_seconds':round(seconds(runner['time'])-seconds(own['time']),2) if own and runner and rank==1 else None}
 output['qualifying_intelligence']=qualifying_intelligence
 output['rivals_view']=make_view(EVENTS,qualifying_ladders,intelligence,[{**c,'resolved':c['source_pdf'] in canonical.get('confirmed_meets',{})} for c in date_conflicts])
+output['christmas_open']=build_christmas_open(DATA/'christmas_open_psych_sheet.csv')
 output['qualifying_excluded_records']=excluded_count
 output['date_conflicts']=date_conflicts
 
