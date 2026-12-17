@@ -13,4 +13,10 @@ class ChristmasOpenTests(unittest.TestCase):
     def test_published_data(self):
         c=json.loads((ROOT/'docs/data.json').read_text())['christmas_open']
         self.assertEqual(len(c['entries']),6);self.assertIn('provisional',c['note'])
+    def test_no_swimmer_listed_twice_in_a_rivals_ladder(self):
+        v=json.loads((ROOT/'docs/data.json').read_text())['rivals_view']
+        for cards in v['groups'].values():
+            for c in cards:
+                names=[r['short_name'] for r in c['ladder']]
+                self.assertEqual(len(names),len(set(names)),c['event'])
 if __name__=='__main__':unittest.main()

@@ -1,3 +1,7 @@
+## 2026-12-17 · Rivals: duplicate swimmer fixed, Christmas Open links
+- Rivals: a swimmer listed with and without a middle initial in different PDFs (for example "Whilby, Dominic" and "Whilby, Dominic Z") was counted twice in the 100 Fly ladder. Competitors are now matched on last name and first name, so each swimmer appears once. The 100 Fly field goes from 17 to 16.
+- Christmas Open panel: each entered event now links to its Rivals card.
+
 ## 2026-12-16 · Christmas Open seeds
 - Rivals: added a Christmas Open panel (17–20 Dec 2026, National Aquatic Centre) from the posted ASAJ psych sheet. It shows Aidan's six entries, his seed rank among listed 13–14s and in the 2027 group, and who is seeded faster. Seeds are undated, so they are provisional and do not count toward qualifying rankings.
 - Not entered: 50 Fly, 100 Back, 100 Free and 200 Breast.

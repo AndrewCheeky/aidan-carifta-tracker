@@ -122,6 +122,15 @@ for r in history:
 # For CARIFTA 2027, only dated LCM performances from 2026-07-01 qualify.
 # The final local qualifying meet date and up-to-date qualifying-period rankings
 # have not been supplied: fail closed on selection priority and team selection.
+def swimmer_key(name):
+    """Same swimmer across PDFs: last name + first given name only (a middle initial such as 'Whilby, Dominic Z' is dropped)."""
+    name=' '.join(str(name).split())
+    if ',' in name:
+        last,given=(x.strip() for x in name.split(',',1));first=(given.split() or [''])[0]
+    else:
+        parts=name.split();first,last=parts[0],parts[-1]
+    return ''.join(c for c in (last+first).casefold() if c.isalpha())
+
 CARIFTA_START=date(2026,7,1)
 CARIFTA_CRITERIA={
  'document':'2026 Carifta Criteria.pdf',
@@ -280,7 +289,7 @@ from collections import defaultdict
 by_event=defaultdict(lambda:defaultdict(list))
 for row in competitor_results:
     if row['gender']=='Boys' and row['course']=='LCM' and row['age'] in ('13','14'):
-        key=''.join(ch for ch in row['swimmer'].casefold() if ch.isalpha())
+        key=swimmer_key(row['swimmer'])
         by_event[row['event']][key].append(row)
 intelligence={}
 for event in EVENTS:
@@ -340,7 +349,7 @@ for event in EVENTS:
             excluded_count+=1;continue
         if not row.get('meet_start') or not row.get('meet_end') or row['meet_start']<CARIFTA_START.isoformat() or row['meet_end']<CARIFTA_START.isoformat() or row['meet_start']!=row['meet_end']:
             excluded_count+=1;continue
-        by_swimmer[''.join(c for c in row['swimmer'].casefold() if c.isalpha())].append(row)
+        by_swimmer[swimmer_key(row['swimmer'])].append(row)
     for row in history:
         if row['event']!=event:continue
         if (row['source_pdf'] in conflicting_pdfs and not conflict_eligibility[row['source_pdf']]) or row['race_date']<CARIFTA_START.isoformat() or (row['date_precision']=='meet_range' and row['meet_dates'].split(' to ')[0]<CARIFTA_START.isoformat()):
