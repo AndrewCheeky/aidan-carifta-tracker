@@ -1,3 +1,6 @@
+## 2026-12-17 · Margin bars in the Christmas Open panel
+- Christmas Open panel: each entered event now shows its Rivals safety-margin (or closeness-to-2nd) bar for quick viewing.
+
 ## 2026-12-17 · Rivals: duplicate swimmer fixed, Christmas Open links
 - Rivals: a swimmer listed with and without a middle initial in different PDFs (for example "Whilby, Dominic" and "Whilby, Dominic Z") was counted twice in the 100 Fly ladder. Competitors are now matched on last name and first name, so each swimmer appears once. The 100 Fly field goes from 17 to 16.
 - Christmas Open panel: each entered event now links to its Rivals card.
