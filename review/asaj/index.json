@@ -5,7 +5,7 @@
     "https://asaj.com.jm/rankings": {
       "category": "rankings",
       "title": "ASAJ listing: rankings",
-      "sha256": "3fef9e8130d71d22514e8a5f86bd52165d9cbb25abe19de633ed54101868f94f",
+      "sha256": "c67c205508ddea9d94ae74b9a7e1524b92640e5c319cea12cbdb400c742c8318",
       "content_type": "html",
       "links": [
         {
@@ -105,6 +105,14 @@
           "title": "Carifta 2027 06-09-2026.pdf"
         },
         {
+          "url": "https://asaj.com.jm/swimming/carifta-2027-12-11-2026.pdf/@@display-file/file",
+          "title": "Carifta 2027 12-11-2026.pdf"
+        },
+        {
+          "url": "https://asaj.com.jm/swimming/carifta-2027-14-12-2026.pdf/@@display-file/file",
+          "title": "Carifta 2027 14-12-2026.pdf"
+        },
+        {
           "url": "https://asaj.com.jm/swimming/carifta-2027-29-09-2026.pdf/@@display-file/file",
           "title": "Carifta 2027 29-09-2026.pdf"
         },
@@ -133,12 +141,16 @@
           "title": "General Ranking 29-06-2026.pdf"
         },
         {
-          "url": "https://asaj.com.jm/swimming/general-rankings-01-06-2026.pdf/@@display-file/file",
-          "title": "General Rankings 01-06-2026.pdf"
-        },
-        {
           "url": "https://asaj.com.jm/swimming/general-rankings-06-09-2026.pdf/@@display-file/file",
           "title": "General Rankings 06-09-2026.pdf"
+        },
+        {
+          "url": "https://asaj.com.jm/swimming/general-rankings-12-11-2026.pdf/@@display-file/file",
+          "title": "General Rankings 12-11-2026.pdf"
+        },
+        {
+          "url": "https://asaj.com.jm/swimming/general-rankings-14-12-2026.pdf/@@display-file/file",
+          "title": "General Rankings 14-12-2026.pdf"
         },
         {
           "url": "https://asaj.com.jm/swimming/general-rankings-29-09-2026.pdf/@@display-file/file",
@@ -149,32 +161,16 @@
           "title": "Goodwill 2025 Qualifying Times.pdf"
         },
         {
-          "url": "https://asaj.com.jm/swimming/goodwill-2026-rankings-09-06-2026.pdf/@@display-file/file",
-          "title": "Goodwill 2026 Rankings 09-06-2026.pdf"
-        },
-        {
-          "url": "https://asaj.com.jm/swimming/goodwill-2026-rankings-22-06-2026-v-2.pdf/@@display-file/file",
-          "title": "Goodwill 2026 Rankings 22-06-2026 v.2.pdf"
-        },
-        {
           "url": "https://asaj.com.jm/swimming/goodwill-2026-rankings-22-06-2026-v-4.pdf/@@display-file/file",
           "title": "Goodwill 2026 Rankings 22-06-2026 v.4.pdf"
         },
         {
-          "url": "https://asaj.com.jm/swimming/goodwill-2026-rankings-22-06-2026-v.pdf/@@display-file/file",
-          "title": "Goodwill 2026 Rankings 22-06-2026 v.pdf"
+          "url": "https://asaj.com.jm/swimming/lima-2027-14-12-2026.pdf/@@display-file/file",
+          "title": "Lima 2027 14-12-2026.pdf"
         },
         {
-          "url": "https://asaj.com.jm/swimming/goodwill-2026-rankings-22-06-2026.pdf/@@display-file/file",
-          "title": "Goodwill 2026 Rankings 22-06-2026.pdf"
-        },
-        {
-          "url": "https://asaj.com.jm/swimming/goodwill-2026-rankings-27-05-2026.pdf/@@display-file/file",
-          "title": "Goodwill 2026 Rankings 27-05-2026.pdf"
-        },
-        {
-          "url": "https://asaj.com.jm/swimming/goodwill-2026-rankings-31-05-2026.pdf/@@display-file/file",
-          "title": "Goodwill 2026 Rankings 31-05-2026.pdf"
+          "url": "https://asaj.com.jm/swimming/lima-2027-17-12-2026.pdf/@@display-file/file",
+          "title": "Lima 2027 17-12-2026.pdf"
         },
         {
           "url": "https://asaj.com.jm/swimming/lima-2027-29-09-2026.pdf/@@display-file/file",
@@ -195,6 +191,10 @@
         {
           "url": "https://asaj.com.jm/swimming/selection-criteria-2026-youth-olympic-games.pdf/@@display-file/file",
           "title": "Selection Criteria 2026 Youth Olympic Games .pdf"
+        },
+        {
+          "url": "https://asaj.com.jm/swimming/top-10-rankings-12-11-2026.pdf/@@display-file/file",
+          "title": "Top 10 Rankings 12-11-2026.pdf"
         },
         {
           "url": "https://asaj.com.jm/swimming/top-10-rankings-29-09-2026.pdf/@@display-file/file",
@@ -231,6 +231,28 @@
       "download_url": "https://asaj.com.jm/swimming/carifta-2027-06-09-2026.pdf/@@download/file",
       "review_status": "needs_human_review",
       "pages": 2,
+      "aidan_mentions": [],
+      "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
+    },
+    "https://asaj.com.jm/swimming/carifta-2027-12-11-2026.pdf": {
+      "category": "rankings",
+      "title": "Carifta 2027 12-11-2026.pdf",
+      "sha256": "6eaec7704c8e6caf90ca875f6984be0485b6ab6fae6f72b86e4d37b546f8007e",
+      "content_type": "pdf",
+      "download_url": "https://asaj.com.jm/swimming/carifta-2027-12-11-2026.pdf/@@download/file",
+      "review_status": "needs_human_review",
+      "pages": 3,
+      "aidan_mentions": [],
+      "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
+    },
+    "https://asaj.com.jm/swimming/carifta-2027-14-12-2026.pdf": {
+      "category": "rankings",
+      "title": "Carifta 2027 14-12-2026.pdf",
+      "sha256": "58405645dcbe594e4625068bc2148b70039e5862bf8ef037d1660fbb7306b99c",
+      "content_type": "pdf",
+      "download_url": "https://asaj.com.jm/swimming/carifta-2027-14-12-2026.pdf/@@download/file",
+      "review_status": "needs_human_review",
+      "pages": 4,
       "aidan_mentions": [],
       "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
     },
@@ -333,6 +355,28 @@
       "aidan_mentions": [],
       "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
     },
+    "https://asaj.com.jm/swimming/general-rankings-12-11-2026.pdf": {
+      "category": "rankings",
+      "title": "General Rankings 12-11-2026.pdf",
+      "sha256": "2cf9f6527257aec1ec00dacf8c8b19739d0e31788d38da8132eb1ad73d4039c0",
+      "content_type": "pdf",
+      "download_url": "https://asaj.com.jm/swimming/general-rankings-12-11-2026.pdf/@@download/file",
+      "review_status": "needs_human_review",
+      "pages": 36,
+      "aidan_mentions": [],
+      "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
+    },
+    "https://asaj.com.jm/swimming/general-rankings-14-12-2026.pdf": {
+      "category": "rankings",
+      "title": "General Rankings 14-12-2026.pdf",
+      "sha256": "29698ec75707dce1f771f2bcaad550f4ad08de4e786d2a4a0e25f955008241cb",
+      "content_type": "pdf",
+      "download_url": "https://asaj.com.jm/swimming/general-rankings-14-12-2026.pdf/@@download/file",
+      "review_status": "needs_human_review",
+      "pages": 36,
+      "aidan_mentions": [],
+      "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
+    },
     "https://asaj.com.jm/swimming/general-rankings-29-09-2026.pdf": {
       "category": "rankings",
       "title": "General Rankings 29-09-2026.pdf",
@@ -421,6 +465,17 @@
       "aidan_mentions": [],
       "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
     },
+    "https://asaj.com.jm/swimming/top-10-rankings-12-11-2026.pdf": {
+      "category": "rankings",
+      "title": "Top 10 Rankings 12-11-2026.pdf",
+      "sha256": "0bd7859284deab69b8e2149a73ee65b2bc9e1962dc255d96d96ce29f9dc47c97",
+      "content_type": "pdf",
+      "download_url": "https://asaj.com.jm/swimming/top-10-rankings-12-11-2026.pdf/@@download/file",
+      "review_status": "needs_human_review",
+      "pages": 7,
+      "aidan_mentions": [],
+      "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
+    },
     "https://asaj.com.jm/swimming/top-10-rankings-29-09-2026.pdf": {
       "category": "rankings",
       "title": "Top 10 Rankings 29-09-2026.pdf",
@@ -443,10 +498,32 @@
       "aidan_mentions": [],
       "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
     },
+    "https://asaj.com.jm/swimming/world-short-course-championships-2026-rankings-13-07-2026.pdf": {
+      "category": "rankings",
+      "title": "World Short Course Championships 2026 Rankings 13-07-2026.pdf",
+      "sha256": "64b56ae2d62747a67f165320ebac2db00813915f1e45c3ce516a983394a4ee65",
+      "content_type": "pdf",
+      "download_url": "https://asaj.com.jm/swimming/world-short-course-championships-2026-rankings-13-07-2026.pdf/@@download/file",
+      "review_status": "needs_human_review",
+      "pages": 1,
+      "aidan_mentions": [],
+      "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
+    },
+    "https://asaj.com.jm/swimming/youth-olympics-2026-qualifiers-and-rankings.pdf": {
+      "category": "rankings",
+      "title": "Youth Olympics 2026 Qualifiers and Rankings.pdf",
+      "sha256": "53574d45344190123a1262fc168f26a7edbb0d89c2559c82c7d3d895e59398fc",
+      "content_type": "pdf",
+      "download_url": "https://asaj.com.jm/swimming/youth-olympics-2026-qualifiers-and-rankings.pdf/@@download/file",
+      "review_status": "needs_human_review",
+      "pages": 2,
+      "aidan_mentions": [],
+      "extraction_note": "Candidate text only. Check original PDF tables, age, event, course and times manually."
+    },
     "https://www.asaj.com.jm/calendar/2027": {
       "category": "calendar",
       "title": "ASAJ listing: calendar",
-      "sha256": "2bbfda7bed95c1ac0c29578e3590019421b58df9adb33e3d98e1ad2009e2a02e",
+      "sha256": "b50d9d6638a4af3080ecedf535240a7dfa8eff5eb07fc82015a8c3a0c349b422",
       "content_type": "html",
       "links": [
         {
@@ -462,6 +539,14 @@
           "title": "Karl Dalhouse Memorial Swim Meet"
         },
         {
+          "url": "https://www.asaj.com.jm/events/carifta-2027-aquatics-championships",
+          "title": "CARIFTA Aquatics Championships"
+        },
+        {
+          "url": "https://www.asaj.com.jm/events/issa-high-school-swim-meet",
+          "title": "ISSA High School & University Swim Meet"
+        },
+        {
           "url": "https://www.asaj.com.jm/results",
           "title": "Results archive"
         }
@@ -471,7 +556,7 @@
     "https://www.asaj.com.jm/events/aggregator": {
       "category": "events",
       "title": "ASAJ listing: events",
-      "sha256": "2422934c2a9642dd96a3368ff024956b9c62510a83948dccc294baf415162abb",
+      "sha256": "ebb6278bf94dfcc4bba616c741566f5955147546bb08c86528fd285b71c8a104",
       "content_type": "html",
       "links": [
         {
@@ -485,10 +570,6 @@
         {
           "url": "https://www.asaj.com.jm/events",
           "title": "Meets & Results"
-        },
-        {
-          "url": "https://www.asaj.com.jm/events/2025-asaj-distance-development-meet",
-          "title": "2025 ASAJ Distance Development Meet"
         },
         {
           "url": "https://www.asaj.com.jm/events/2026-asaj-development-meet-september",
@@ -523,10 +604,6 @@
           "title": "ASAJ Development Meet January 2026"
         },
         {
-          "url": "https://www.asaj.com.jm/events/asaj-development-meet-sept-2025",
-          "title": "ASAJ Development Meet Sept 2025"
-        },
-        {
           "url": "https://www.asaj.com.jm/events/asaj-distance-development-meet-2026",
           "title": "ASAJ Distance Development Meet 2026"
         },
@@ -535,8 +612,16 @@
           "title": "Carifta 2026 Aquatics Championships"
         },
         {
+          "url": "https://www.asaj.com.jm/events/carifta-2027-aquatics-championships",
+          "title": "Carifta 2027 Aquatics Championships"
+        },
+        {
           "url": "https://www.asaj.com.jm/events/dean-martin-memorial-meet",
           "title": "Dean Martin Memorial Meet"
+        },
+        {
+          "url": "https://www.asaj.com.jm/events/issa-high-school-swim-meet",
+          "title": "ISSA High School Swim Meet"
         },
         {
           "url": "https://www.asaj.com.jm/results",
@@ -548,7 +633,7 @@
     "https://www.asaj.com.jm/resources": {
       "category": "resources",
       "title": "ASAJ listing: resources",
-      "sha256": "9e863f32e4b81bac6c62e09f1d4425892648aac138c7528619b735b98a8afcea",
+      "sha256": "ac499f1523d7d76cca844007e400504d0fd337d93f963288d6ae7db2d17592dd",
       "content_type": "html",
       "links": [
         {
@@ -596,6 +681,10 @@
           "title": "FINA Open Water Manual"
         },
         {
+          "url": "https://www.asaj.com.jm/media/tuss-time-standards-2025-2028.pdf/@@download/file",
+          "title": "2025-2028 Swimming Time Standards"
+        },
+        {
           "url": "https://www.asaj.com.jm/media/world-juniors-amendment-revised-may-10-2023_240721_101937.pdf",
           "title": "World Junior Champs"
         },
@@ -604,24 +693,16 @@
           "title": "ASAJ Articles of Incorporation"
         },
         {
-          "url": "https://www.asaj.com.jm/resources/2026-cac-games-criteria-revised.pdf",
-          "title": "2026 CAC Games Criteria"
-        },
-        {
           "url": "https://www.asaj.com.jm/resources/2026-carifta-criteria.pdf",
           "title": "CARIFTA Swimming criteria"
         },
         {
-          "url": "https://www.asaj.com.jm/resources/2026-carifta-ow-criteria.pdf",
-          "title": "2026 Carifta Open Water criteria"
-        },
-        {
-          "url": "https://www.asaj.com.jm/resources/2026-goodwill-qualifying-times.pdf",
-          "title": "2026 Goodwill Qualifying Times"
-        },
-        {
           "url": "https://www.asaj.com.jm/resources/2026-pan-pacific-swimming-championships-criteria.pdf",
           "title": "2026 Pan Pacific Swimming Championships Criteria"
+        },
+        {
+          "url": "https://www.asaj.com.jm/resources/2026-revised-artistic-swimming-national-athlete-qualification.pdf/@@download/file",
+          "title": "2026 Revised Artistic Swimming National Athlete Qualification"
         },
         {
           "url": "https://www.asaj.com.jm/resources/2026-world-championships-25m-criteria.pdf/@@download/file",
@@ -632,8 +713,8 @@
           "title": "Explanation for Youth Olympic and Commonwealth Games"
         },
         {
-          "url": "https://www.asaj.com.jm/resources/2026-youth-olympics-criteria-july-2026.pdf/@@download/file",
-          "title": "2026 Youth Olympics Criteria"
+          "url": "https://www.asaj.com.jm/resources/2027-goodwill-qualifying-times.pdf/@@download/file",
+          "title": "2027 Goodwill Qualifying Times"
         },
         {
           "url": "https://www.asaj.com.jm/resources/age-group-development-model.pdf",
@@ -688,6 +769,10 @@
           "title": "Strategic Plan 2024-2027"
         },
         {
+          "url": "https://www.asaj.com.jm/resources/carifta-2027-open-water-selection-criteria.pdf/@@download/file",
+          "title": "2027 Carifta Open Water criteria"
+        },
+        {
           "url": "https://www.asaj.com.jm/resources/carifta-2027-qt.pdf",
           "title": "2027 CARIFTA Qualifying Times"
         },
@@ -730,10 +815,6 @@
         {
           "url": "https://www.asaj.com.jm/resources/revised-criteria-for-selecting-alternates-for-jamaica-national-teams-for-swimming-updates-feb-2-2026.pdf",
           "title": "Criteria for selecting alternates for international swim meets"
-        },
-        {
-          "url": "https://www.asaj.com.jm/resources/selection-criteria-2026-commonwealth-games-revised.pdf",
-          "title": "2026 Commonwealth Games Criteria"
         },
         {
           "url": "https://www.asaj.com.jm/resources/snrs-feb2023-1.pdf",
@@ -810,10 +891,6 @@
         {
           "url": "https://www.asaj.com.jm/results",
           "title": "Results archive"
-        },
-        {
-          "url": "https://www.asaj.com.jm/tuss-time-standards-2025-2028.pdf",
-          "title": "2025-2028 Swimming Time Standards"
         }
       ],
       "review_status": "listing_only"
@@ -821,6 +898,13 @@
   },
   "new_or_changed_documents": [
     "https://asaj.com.jm/rankings",
+    "https://asaj.com.jm/swimming/carifta-2027-12-11-2026.pdf",
+    "https://asaj.com.jm/swimming/carifta-2027-14-12-2026.pdf",
+    "https://asaj.com.jm/swimming/general-rankings-12-11-2026.pdf",
+    "https://asaj.com.jm/swimming/general-rankings-14-12-2026.pdf",
+    "https://asaj.com.jm/swimming/top-10-rankings-12-11-2026.pdf",
+    "https://asaj.com.jm/swimming/world-short-course-championships-2026-rankings-13-07-2026.pdf",
+    "https://asaj.com.jm/swimming/youth-olympics-2026-qualifiers-and-rankings.pdf",
     "https://www.asaj.com.jm/calendar/2027",
     "https://www.asaj.com.jm/events/aggregator",
     "https://www.asaj.com.jm/resources"
