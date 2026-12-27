@@ -44,14 +44,14 @@ class RivalsViewTests(unittest.TestCase):
         self.assertEqual([(r['short_name'],r['count']) for r in v['watch']],[('Aidan S.',2),('Joel S.',2)])
     def test_live_data_privacy_and_unchanged_rank(self):
         data=json.loads((ROOT/'docs/data.json').read_text());v=data['rivals_view']
-        self.assertEqual(v['summary'],{'top_two_count':7,'events_with_eligible_results':11,'closest_chase':{'event':'100 Back','gap_seconds':1.66},'needs_swim_count':2})
+        self.assertEqual(v['summary'],{'top_two_count':1,'events_with_eligible_results':11,'closest_chase':{'event':'400 IM','gap_seconds':0.88},'needs_swim_count':2})
         self.assertEqual(v['excluded_meets'],[])
         for group in v['groups'].values():
             for c in group:
                 for r in c['ladder']:
                     self.assertNotIn('name',r);self.assertIn('source_pdf',r);self.assertIn('source_page',r)
                     self.assertRegex(r['short_name'],r'^[A-Za-z-]+ [A-Za-z]{1,2}\.$')
-        self.assertEqual(data['qualifying_intelligence']['400 IM']['rank'],1)
+        self.assertEqual(data['qualifying_intelligence']['400 IM']['rank'],3)  # behind Sinclair and Wan once the full Christmas Open field is loaded
     def test_canonical_swimaz(self):
         c=json.loads((ROOT/'data/meet_date_canonical.json').read_text())['confirmed_meets']['asaj-pdfs/2026 Swimaz results.pdf']
         self.assertEqual((c['start'],c['end']),('2026-06-20','2026-06-20'))

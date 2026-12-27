@@ -1,3 +1,9 @@
+## 2026-12-27 · Official Christmas Open results loaded
+- Added the official ASAJ results PDF for the 2026 Christmas Open (17–20 Dec) and loaded every individual boys' and girls' swim (3,289 rows, finals and prelims) plus Aidan's 11 swims. Rows were cross-checked against the raw Hy-Tek export, which also gave the exact race day for each event, so these rows are dated by day instead of as a meet range.
+- Rivals ladders now include Kione Deshong, Noah Parker, Keniel Ledgister, William Wan and the rest of the field. Aidan is top two in one event (50 Fly, 0.04s ahead of Ledgister, who moves up from 12) instead of seven; 400 IM, 100 Fly, 200 IM and 200 Fly are now "close" rather than "safe".
+- Aidan's exact swim dates and splits are in `data/christmas_open_results/aidan_swims.csv`.
+- A meet with several exact race days is no longer reported as a date conflict (a multi-day range still is).
+
 ## 2026-12-17 · Margin bars in the Christmas Open panel
 - Christmas Open panel: each entered event now shows its Rivals safety-margin (or closeness-to-2nd) bar for quick viewing.
 
