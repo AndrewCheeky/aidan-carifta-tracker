@@ -1,3 +1,9 @@
+## 2026-12-27 · Rivals are ranked only if they are on the ASAJ master list
+- The names in the ASAJ General Rankings (29 Sep 2026) are now the master list of known ASAJ swimmers (data/asaj_master_names.csv, 284 names). Only swimmers on that list are ranked. A person can add confirmed swimmers in data/asaj_master_confirmed.csv.
+- Swimmers not on the list are held as unverified. Those who are faster than Aidan in an event are listed in data.json (unverified_faster_than_aidan) so they can be confirmed: Deshong (BSSS) and Ledgister (UNAAS).
+- Age grouping still follows the oldest age printed in 2026.
+- Effect on Aidan: 50 Fly 1st (Whilby 28.16 is the closest challenger), 100 Fly 2nd, 100 Breast 2nd, 200 IM 3rd, 50 Free 3rd, 200 Fly 3rd, 200 Breast 3rd, 400 IM 3rd. The field sizes shrink because many Jamaican swimmers are not in the top-10 list; none of them is faster than Aidan.
+
 ## 2026-12-27 · Non-Jamaican clubs are no longer ranked, and the 2027 group follows each swimmer's oldest 2026 age
 - Swimmers from BSSS (not a Jamaican team) are left out of every ranking and rival list. The list is in data/ineligible_clubs.json so more clubs can be added.
 - A swimmer who was printed at 13 early in 2026 and 14 later (for example Rochlani) is now treated as a 14, so he moves to 15-17 in 2027 and is not counted.

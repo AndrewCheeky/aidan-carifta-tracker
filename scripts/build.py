@@ -45,7 +45,27 @@ with (DATA/'asaj_competitor_results.csv').open(newline='') as f:
     competitor_results=list(csv.DictReader(f))
 # Swimmers from non-Jamaican clubs cannot be selected, so they are not counted as rivals.
 INELIGIBLE_CLUBS=set(json.loads((DATA/'ineligible_clubs.json').read_text())['clubs'])
+all_competitor_results=competitor_results
 competitor_results=[r for r in competitor_results if r['club'] not in INELIGIBLE_CLUBS]
+# Master list of known ASAJ swimmers (names from the ASAJ national rankings, plus any a person has confirmed).
+# Only listed swimmers are ranked; the rest are held as unverified and reported, never silently counted.
+import re as _re
+from collections import defaultdict
+def _norm(t):return _re.sub(r'[^a-z]','',t.casefold())
+_master=[r['name'] for r in csv.DictReader((DATA/'asaj_master_names.csv').open(newline=''))]
+_master+=[r['name'] for r in csv.DictReader((DATA/'asaj_master_confirmed.csv').open(newline=''))]
+_master_norm={_norm(n) for n in _master}
+_master_by_last=defaultdict(set)
+for _n in _master:
+    _parts=_n.split()
+    for _k in range(1,len(_parts)):_master_by_last[_norm(''.join(_parts[_k:]))].add(_norm(''.join(_parts[:_k])))
+def known_swimmer(name):
+    last,first=[x.strip() for x in name.split(',',1)] if ',' in name else (name,'')
+    words=first.split()
+    if any(_norm(' '.join(words[:i])+' '+last) in _master_norm for i in range(1,len(words)+1)):return True
+    f=_norm(words[0]) if words else ''
+    return bool(f) and any(g[:4]==f[:4] and (g.startswith(f) or f.startswith(g) or len(f)>=4 and g[:4]==f[:4]) for g in _master_by_last.get(_norm(last),()))
+competitor_results=[r for r in competitor_results if known_swimmer(r['swimmer'])]
 for r in competitor_results:
     if r['verified']!='true' or r['gender'] not in ('Boys','Girls') or r['course']!='LCM' or not r['age'].isdigit():
         raise ValueError('Invalid competitor record')
@@ -379,6 +399,25 @@ for event in EVENTS:
     qualifying_intelligence[event]={'aidan':own,'rank':rank,'count':len(swimmers),'leader':swimmers[0] if swimmers else None,'second':runner,
         'lead_over_second_seconds':round(seconds(runner['time'])-seconds(own['time']),2) if own and runner and rank==1 else None}
 output['qualifying_intelligence']=qualifying_intelligence
+# Unverified swimmers (not on the ASAJ master list) who are faster than Aidan in a target event: these could change his rank
+# if they turn out to be eligible, so they are listed for a person to confirm.
+_oldest={}
+for _r in all_competitor_results:
+    _k=(swimmer_key(_r['swimmer']),_r['gender']);_oldest[_k]=max(_oldest.get(_k,0),int(_r['age']))
+_unverified=defaultdict(dict)
+for _r in all_competitor_results:
+    if known_swimmer(_r['swimmer']) or _r['gender']!='Boys' or _r['course']!='LCM':continue
+    if str(_oldest[(swimmer_key(_r['swimmer']),_r['gender'])]) not in CARIFTA_2027_AGES:continue
+    if not _r.get('meet_start') or _r['meet_start']!=_r['meet_end'] or _r['meet_start']<CARIFTA_START.isoformat():continue
+    cur=_unverified[_r['event']].get(_r['swimmer'])
+    if not cur or seconds(_r['time'])<seconds(cur['time']):_unverified[_r['event']][_r['swimmer']]={'name':_r['swimmer'],'club':_r['club'],'time':_r['time'],'date':_r['meet_start'],'source_pdf':_r['source_pdf'],'source_page':_r['source_page']}
+unverified_faster={}
+for _e,_by in _unverified.items():
+    _a=(qualifying_intelligence.get(_e) or {}).get('aidan')
+    if not _a:continue
+    _f=[v for v in _by.values() if seconds(v['time'])<seconds(_a['time'])]
+    if _f:unverified_faster[_e]=sorted(_f,key=lambda v:seconds(v['time']))
+output['unverified_faster_than_aidan']=unverified_faster
 output['rivals_view']=make_view(EVENTS,qualifying_ladders,intelligence,[{**c,'resolved':c['source_pdf'] in canonical.get('confirmed_meets',{})} for c in date_conflicts])
 output['christmas_open']=build_christmas_open(DATA/'christmas_open_psych_sheet.csv')
 output['qualifying_excluded_records']=excluded_count
