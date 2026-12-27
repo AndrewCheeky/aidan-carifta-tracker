@@ -26,4 +26,10 @@ class ChristmasOpenResults(unittest.TestCase):
         self.assertEqual(len(rows),11)
         im=next(r for r in rows if r['event']=='400 IM')
         self.assertEqual((im['swim_date'],im['splits'].split(' | ')[-1]),('2026-12-18','5:20.88'))
+    def test_intelligence_uses_the_2027_group(self):
+        # Swimmers printed at 14 in 2026 move on to 15-17; those printed at 12 move in.
+        moving_out={'Rochlani, Arush','Sobers, Mihael','Gordon, Daniel','French, Ariko'}
+        for event,v in json.loads((ROOT/'docs/data.json').read_text())['calculated_intelligence'].items():
+            for place in ('leader','second'):
+                if v.get(place):self.assertNotIn(v[place]['name'],moving_out,event)
 if __name__=='__main__':unittest.main()

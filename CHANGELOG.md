@@ -1,3 +1,7 @@
+## 2026-12-27 · Calculated intelligence uses the 2027 group
+- Leader, second place and rank in the event cards now compare Aidan with the 2027 13–14 group (swimmers printed at 12 or 13 in 2026). Swimmers printed at 14, such as Rochlani, Sobers, Gordon and French, move up to 15–17 and are no longer counted; Ledgister and Wan (12) are.
+- The dated 29 Sep ASAJ ranking snapshot is unchanged, because it is the official 13–14 list as published.
+
 ## 2026-12-27 · Official Christmas Open results loaded
 - Added the official ASAJ results PDF for the 2026 Christmas Open (17–20 Dec) and loaded every individual boys' and girls' swim (3,289 rows, finals and prelims) plus Aidan's 11 swims. Rows were cross-checked against the raw Hy-Tek export, which also gave the exact race day for each event, so these rows are dated by day instead of as a meet range.
 - Rivals ladders now include Kione Deshong, Noah Parker, Keniel Ledgister, William Wan and the rest of the field. Aidan is top two in one event (50 Fly, 0.04s ahead of Ledgister, who moves up from 12) instead of seven; 400 IM, 100 Fly, 200 IM and 200 Fly are now "close" rather than "safe".

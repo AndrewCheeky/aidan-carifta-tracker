@@ -289,7 +289,8 @@ for row in date_conflicts:
 from collections import defaultdict
 by_event=defaultdict(lambda:defaultdict(list))
 for row in competitor_results:
-    if row['gender']=='Boys' and row['course']=='LCM' and row['age'] in ('13','14'):
+    # 2027 group: ages go up on 1 January, so swimmers printed at 14 move on to 15-17 and those printed at 12 move in.
+    if row['gender']=='Boys' and row['course']=='LCM' and row['age'] in ('12','13'):
         key=swimmer_key(row['swimmer'])
         by_event[row['event']][key].append(row)
 intelligence={}
