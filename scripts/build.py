@@ -43,6 +43,9 @@ perf=load('performances.csv'); standards=load('standards.csv'); ranks=load('rank
 # Keep mixed-sex heats out of gender-specific comparisons rather than infer gender.
 with (DATA/'asaj_competitor_results.csv').open(newline='') as f:
     competitor_results=list(csv.DictReader(f))
+# Swimmers from non-Jamaican clubs cannot be selected, so they are not counted as rivals.
+INELIGIBLE_CLUBS=set(json.loads((DATA/'ineligible_clubs.json').read_text())['clubs'])
+competitor_results=[r for r in competitor_results if r['club'] not in INELIGIBLE_CLUBS]
 for r in competitor_results:
     if r['verified']!='true' or r['gender'] not in ('Boys','Girls') or r['course']!='LCM' or not r['age'].isdigit():
         raise ValueError('Invalid competitor record')
@@ -287,10 +290,17 @@ for row in date_conflicts:
 # Age is the documented age at each race; these are imported-result comparisons,
 # not an official live age-group ranking or proof of current eligibility.
 from collections import defaultdict
+# A swimmer's 2027 group follows the oldest age printed for them in 2026, because ages go up on 1 January.
+# Someone printed at 13 in March and 14 in May is a 14 for 2026, so is out of the 2027 13-14 group.
+oldest_2026={}
+for _r in competitor_results:
+    _k=(swimmer_key(_r['swimmer']),_r['gender'])
+    oldest_2026[_k]=max(oldest_2026.get(_k,0),int(_r['age']))
+def group_age(row):return str(oldest_2026[(swimmer_key(row['swimmer']),row['gender'])])
 by_event=defaultdict(lambda:defaultdict(list))
 for row in competitor_results:
     # 2027 group: ages go up on 1 January, so swimmers printed at 14 move on to 15-17 and those printed at 12 move in.
-    if row['gender']=='Boys' and row['course']=='LCM' and row['age'] in ('12','13'):
+    if row['gender']=='Boys' and row['course']=='LCM' and group_age(row) in ('12','13'):
         key=swimmer_key(row['swimmer'])
         by_event[row['event']][key].append(row)
 intelligence={}
@@ -344,7 +354,7 @@ excluded_count=0
 for event in EVENTS:
     by_swimmer=defaultdict(list)
     for row in competitor_results:
-        if row['event']!=event or row['gender']!='Boys' or row['age'] not in CARIFTA_2027_AGES or row['course']!='LCM':continue
+        if row['event']!=event or row['gender']!='Boys' or group_age(row) not in CARIFTA_2027_AGES or row['course']!='LCM':continue
         if row.get('canonical_meet_start') and row['canonical_meet_start']<CARIFTA_START.isoformat():
             excluded_count+=1;continue
         if row['source_pdf'] in conflicting_pdfs and not conflict_eligibility[row['source_pdf']]:

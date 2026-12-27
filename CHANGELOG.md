@@ -1,3 +1,8 @@
+## 2026-12-27 · Non-Jamaican clubs are no longer ranked, and the 2027 group follows each swimmer's oldest 2026 age
+- Swimmers from BSSS (not a Jamaican team) are left out of every ranking and rival list. The list is in data/ineligible_clubs.json so more clubs can be added.
+- A swimmer who was printed at 13 early in 2026 and 14 later (for example Rochlani) is now treated as a 14, so he moves to 15-17 in 2027 and is not counted.
+- Effect on Aidan: 50 Fly 2nd to 1st; 100 Breast 3rd to 2nd; 100 Fly 4th to 3rd; 200 IM 4th to 3rd; 100 Back 5th to 4th; 50 Free 4th to 3rd; 200 Breast 4th to 3rd (0.03s behind Jonas for 2nd). 400 IM, 200 Fly and 800 Free are unchanged.
+
 ## 2026-12-27 · Calculated intelligence uses the 2027 group
 - Leader, second place and rank in the event cards now compare Aidan with the 2027 13–14 group (swimmers printed at 12 or 13 in 2026). Swimmers printed at 14, such as Rochlani, Sobers, Gordon and French, move up to 15–17 and are no longer counted; Ledgister and Wan (12) are.
 - The dated 29 Sep ASAJ ranking snapshot is unchanged, because it is the official 13–14 list as published.
