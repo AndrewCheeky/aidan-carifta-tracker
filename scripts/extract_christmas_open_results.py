@@ -15,17 +15,17 @@ START,END='2026-12-17','2026-12-20'
 DATES=ROOT/'data/christmas_open_results/event_dates.csv'
 COMP=ROOT/'data/asaj_competitor_results.csv'
 HIST=ROOT/'data/race_history_2026.csv'
-EVENT=re.compile(r'^#\s*\d+\s+(Boys|Girls)\s+.*?\b(50|100|200|400|800|1500)\s+Meter\s+(Free|Back|Breast|Fly|IM)\b',re.I)
+EVENT=re.compile(r'^#\s*\d+\s+(Boys|Girls|Mixed)\s+.*?\b(50|100|200|400|800|1500)\s+Meter\s+(Free|Back|Breast|Fly|IM)\b',re.I)
 ROW=re.compile(r'(?:^|\s)\*?(\d+)\s+(.+?,\s*[^,]+?)\s+(\d{1,2})\s+([A-Z0-9-]{2,12})\s+((?:\d+:)?\d{1,2}\.\d{2})#?%?\s*$')
-def crop(page,col):
+def crop(page,col,pdf=None):
     # HY-TEK prints three independent columns per page; read each one on its own.
-    return subprocess.run(['pdftotext','-f',str(page),'-l',str(page),'-x',str(int(10+194.4*col)),'-y','40','-W','194','-H','740','-layout',str(PDF),'-'],capture_output=True,text=True,check=True).stdout
-def parse():
-    n=int(re.search(r'Pages:\s+(\d+)',subprocess.run(['pdfinfo',str(PDF)],capture_output=True,text=True,check=True).stdout).group(1))
+    return subprocess.run(['pdftotext','-f',str(page),'-l',str(page),'-x',str(int(10+194.4*col)),'-y','40','-W','194','-H','740','-layout',str(pdf or PDF),'-'],capture_output=True,text=True,check=True).stdout
+def parse(pdf=None):
+    n=int(re.search(r'Pages:\s+(\d+)',subprocess.run(['pdfinfo',str(pdf or PDF)],capture_output=True,text=True,check=True).stdout).group(1))
     rows=[];event=gender=eno=None;rnd='Finals'
     for page in range(1,n+1):
         for col in range(3):
-            for raw in crop(page,col).splitlines():
+            for raw in crop(page,col,pdf).splitlines():
                 line=raw.strip()
                 head=re.search(r'\(?#\s*\d+\s+(Boys|Girls|Men|Women|Mixed)\b.*',line)
                 if head and not line.startswith(('Meet','National')):

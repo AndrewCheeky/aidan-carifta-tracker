@@ -33,3 +33,22 @@ class ChristmasOpenResults(unittest.TestCase):
             for place in ('leader','second'):
                 if v.get(place):self.assertNotIn(v[place]['name'],moving_out,event)
 if __name__=='__main__':unittest.main()
+
+
+class TestSeptOctDeanMartinCoverage(unittest.TestCase):
+    def rows(self):
+        import csv
+        return list(csv.DictReader(open(ROOT/'data/asaj_competitor_results.csv')))
+    def test_dev_meet_2_and_distance_meet_loaded_with_exact_days(self):
+        rows=self.rows()
+        dev=[r for r in rows if 'Development Meet 2' in r['source_pdf']]
+        dist=[r for r in rows if 'Distance Meet' in r['source_pdf']]
+        self.assertGreater(len(dev),100);self.assertGreater(len(dist),200)
+        self.assertEqual({r['meet_start'] for r in dev},{'2026-09-26'})
+        self.assertEqual({r['meet_start'] for r in dist},{'2026-10-10'})
+        self.assertTrue(all(r['gender'] in('Boys','Girls') for r in dev+dist))
+    def test_dean_martin_has_real_race_days(self):
+        rows=[r for r in self.rows() if 'Dean Martin' in r['source_pdf']]
+        exact={r['meet_start'] for r in rows if r['date_precision']=='exact'}
+        self.assertEqual(exact,{'2026-10-30','2026-10-31','2026-11-01'})
+        self.assertNotIn('2026-11-02',{r['meet_start'] for r in rows})
