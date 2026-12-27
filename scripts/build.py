@@ -244,7 +244,8 @@ date_conflicts=[]
 for pdf_path in sorted(set(pdf_history)&set(pdf_competitors)):
     a_dates=sorted({r['race_date'] for r in pdf_history[pdf_path]})
     b_dates=sorted({(r['meet_start'],r['meet_end']) for r in pdf_competitors[pdf_path]})
-    if any((a!=start or a!=end) for a in a_dates for start,end in b_dates):
+    # Every Aidan race date must be an exact (single-day) competitor date; a multi-day range is still a conflict.
+    if any(not any(a==start==end for start,end in b_dates) for a in a_dates):
         date_conflicts.append({'meet':pdf_history[pdf_path][0]['meet_name'],
             'history_dates':a_dates,'competitor_ranges':[{'start':x,'end':y} for x,y in b_dates],
             'source_pdf':pdf_path,'history_precision':sorted({r['date_precision'] for r in pdf_history[pdf_path]})})
