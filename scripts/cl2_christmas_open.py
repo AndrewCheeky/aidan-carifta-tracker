@@ -19,12 +19,12 @@ def parse(path):
         if line.startswith('D0'):
             last=None
             m=HEAD.search(line,50)
-            if not m or m.group(4) not in 'MF':continue
+            if not m:continue
             q=m.end();dist=int(line[q:q+4]);stroke=line[q+4];ev=line[q+5:q+9].strip();d=line[q+13:q+21]
             if stroke not in STROKE or not d.isdigit():continue
             f=[line[q+21+i*9:q+30+i*9] for i in range(4)]
             seed,prelim,_,final=(t(x) for x in f)
-            last=dict(name=line[11:39].strip(),age=m.group(2).strip(),gender='Boys' if m.group(4)=='M' else 'Girls',event=f"{dist} {'IM' if stroke=='5' else STROKE[stroke]}",event_no=ev,date=f"{d[4:]}-{d[:2]}-{d[2:4]}",seed=seed,prelim=prelim,final=final,splits={})
+            last=dict(name=line[11:39].strip(),age=m.group(2).strip(),sex=m.group(3),gender={'M':'Boys','F':'Girls'}.get(m.group(4),'Mixed'),event=f"{dist} {'IM' if stroke=='5' else STROKE[stroke]}",event_no=ev,date=f"{d[4:]}-{d[:2]}-{d[2:4]}",seed=seed,prelim=prelim,final=final,splits={})
             swims.append(last)
         elif line.startswith('G0') and last:
             tok=line[11:].split()
