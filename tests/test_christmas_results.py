@@ -69,3 +69,21 @@ class TestEligibility(unittest.TestCase):
         for ev,v in d['calculated_intelligence'].items():
             for place in ('leader','second'):
                 if v.get(place):self.assertNotEqual(v[place]['name'],'Rochlani, Arush',ev)
+
+
+class TestMasterList(unittest.TestCase):
+    def test_only_known_asaj_swimmers_are_ranked(self):
+        d=json.loads((ROOT/'docs/data.json').read_text())
+        for ev,v in d['qualifying_intelligence'].items():
+            for place in ('leader','second'):
+                if v and v.get(place):self.assertNotIn(v[place]['name'],('Deshong, Kione','Ledgister, Keniel'),ev)
+        q=d['qualifying_intelligence']
+        self.assertEqual((q['50 Fly']['rank'],q['100 Fly']['rank'],q['100 Breast']['rank']),(1,2,2))
+    def test_unverified_faster_swimmers_are_reported(self):
+        d=json.loads((ROOT/'docs/data.json').read_text())['unverified_faster_than_aidan']
+        names={x['name'] for v in d.values() for x in v}
+        self.assertEqual(names,{'Deshong, Kione','Ledgister, Keniel'})
+    def test_master_list_present(self):
+        rows=list(csv.DictReader((ROOT/'data/asaj_master_names.csv').open()))
+        self.assertGreater(len(rows),250)
+        self.assertIn('Aidan Seaton',{r['name'] for r in rows})
