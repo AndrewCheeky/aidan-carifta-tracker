@@ -52,3 +52,20 @@ class TestSeptOctDeanMartinCoverage(unittest.TestCase):
         exact={r['meet_start'] for r in rows if r['date_precision']=='exact'}
         self.assertEqual(exact,{'2026-10-30','2026-10-31','2026-11-01'})
         self.assertNotIn('2026-11-02',{r['meet_start'] for r in rows})
+
+
+class TestEligibility(unittest.TestCase):
+    def test_non_jamaican_club_not_ranked(self):
+        d=json.loads((ROOT/'docs/data.json').read_text())
+        comp=json.loads((ROOT/'docs/competitors.json').read_text())
+        self.assertFalse([r for r in comp if r['club']=='BSSS'])
+        for ev,v in d['qualifying_intelligence'].items():
+            for place in ('leader','second'):
+                if v and v.get(place):self.assertNotEqual(v[place]['name'],'Deshong, Kione',ev)
+        q=d['qualifying_intelligence']
+        self.assertEqual((q['50 Fly']['rank'],q['100 Breast']['rank']),(1,2))
+    def test_group_follows_oldest_age_printed_in_2026(self):
+        d=json.loads((ROOT/'docs/data.json').read_text())
+        for ev,v in d['calculated_intelligence'].items():
+            for place in ('leader','second'):
+                if v.get(place):self.assertNotEqual(v[place]['name'],'Rochlani, Arush',ev)
